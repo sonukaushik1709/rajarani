@@ -1,0 +1,13 @@
+name: GitHub wali pipeline
+on: push
+jobs:
+  check-bats-version:
+    runs-on: self-hosted
+      
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+
+ 
+
+
